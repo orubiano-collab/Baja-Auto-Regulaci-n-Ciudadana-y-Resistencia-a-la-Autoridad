@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ficha Técnica PP2 · Baja Auto-Regulación Ciudadana · Rebolo 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,800;1,400;1,800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#F4F4F4; --surface:#FFFFFF; --card:#FFFFFF; --card2:#F7F8FA;
+  --accent:#D6534A; --acc2:#C0392B; --acc-bg:rgba(214,83,74,.08); --acc-brd:rgba(214,83,74,.28);
+  --gold:#C8A84B; --gold2:#9C7A2E; --gold-bg:rgba(200,168,75,.14); --gold-brd:rgba(200,168,75,.4);
+  --steel:#0057A8; --stl-bg:rgba(0,87,168,.07); --stl-brd:rgba(0,87,168,.22);
+  --teal:#0E9F6E; --teal-bg:rgba(14,159,110,.09); --teal-brd:rgba(14,159,110,.25);
+  --orange:#E07A28; --orange-d:#B85C00; --orange-bg:rgba(224,122,40,.09); --orange-brd:rgba(224,122,40,.32);
+  --border:rgba(0,40,85,.12); --brd2:rgba(0,40,85,.06);
+  --ink:#1C2B3A; --ink2:#3D5568; --ink3:#5A6878;
+  --r:10px; --r2:16px; --r3:24px;
+  --sh:0 4px 24px rgba(0,40,85,.07);
+  --font-d:'Fraunces',Georgia,serif; --font-b:'Space Grotesk',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-b);background:var(--bg);color:var(--ink);min-height:100vh;font-size:15px;line-height:1.65;}
+
+.stripe{height:3px;background:linear-gradient(90deg,var(--steel),var(--gold),var(--teal),var(--accent),var(--steel));background-size:400% 100%;animation:stripeAnim 6s linear infinite;}
+@keyframes stripeAnim{0%{background-position:0%}100%{background-position:400%}}
+
+.topbar{position:sticky;top:3px;z-index:200;background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);padding:11px 32px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+.tb-brand{display:flex;align-items:center;gap:12px;}
+.tb-name{font-family:var(--font-d);font-size:.88em;font-weight:600;color:var(--ink);line-height:1.2;}
+.tb-name span{display:block;font-family:var(--font-b);font-weight:400;font-size:.82em;color:var(--ink3);}
+.tb-pills{display:flex;gap:8px;flex-wrap:wrap;}
+.pill{padding:4px 11px;border-radius:20px;font-size:.68em;font-weight:600;letter-spacing:.04em;border:1px solid;}
+.pill-red{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.pill-gold{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.pill-stl{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--steel);}
+.pill-teal{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+
+.hero{background:linear-gradient(150deg,#002855 0%,#0057A8 100%);padding:56px 32px 80px;position:relative;overflow:hidden;}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:32px;background:var(--bg);border-radius:32px 32px 0 0;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;}
+.hero-glow{position:absolute;top:-100px;right:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(200,168,75,.22) 0%,transparent 65%);pointer-events:none;}
+.hero-inner{max-width:1080px;margin:0 auto;position:relative;z-index:1;}
+.prob-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,168,75,.16);border:1px solid rgba(200,168,75,.4);padding:6px 16px;border-radius:40px;margin-bottom:22px;font-size:.7em;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#FFE9B0;}
+.prob-badge::before{content:'';width:7px;height:7px;border-radius:50%;background:var(--gold);animation:blink 1.6s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.tipo-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(14,159,110,.18);border:1px solid rgba(14,159,110,.4);padding:5px 14px;border-radius:40px;margin-bottom:18px;font-size:.68em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#A8FFD8;}
+.hero h1{font-family:var(--font-d);font-size:clamp(1.8em,4vw,3em);font-weight:800;color:#fff;line-height:1.1;margin-bottom:16px;max-width:820px;font-style:italic;}
+.hero h1 em{font-style:normal;color:#FFE9B0;}
+.prob-text{background:rgba(255,255,255,.07);border:1px solid rgba(200,168,75,.3);border-left:3px solid var(--gold);border-radius:0 var(--r2) var(--r2) 0;padding:18px 24px;margin-bottom:32px;font-size:.91em;color:rgba(255,255,255,.8);line-height:1.75;max-width:820px;}
+.prob-text strong{color:#FFE9B0;font-weight:600;}
+.zones-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px;}
+.zone-chip{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--r2);padding:10px 18px;font-size:.82em;color:#fff;}
+.zone-chip .dot{width:8px;height:8px;border-radius:50%;animation:blink 2s infinite;}
+.dot-red{background:#FFD166;} .dot-gold{background:#9FD8FF;} .dot-teal{background:#6BFFCE;}
+.stats-row{display:flex;gap:24px;flex-wrap:wrap;}
+.stat-num{font-family:var(--font-d);font-size:2.2rem;font-weight:800;color:#fff;line-height:1;}
+.stat-num em{font-style:normal;color:#FFE9B0;font-size:.8em;}
+.stat-lbl{font-size:.7em;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.08em;margin-top:3px;}
+.stat-sep{width:1px;background:rgba(255,255,255,.18);align-self:stretch;}
+
+.wrap{max-width:1080px;margin:0 auto;padding:36px 32px 80px;}
+@media(max-width:640px){.wrap{padding:24px 16px 60px;}}
+
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh);margin-bottom:24px;}
+.card-hdr{padding:20px 28px;border-bottom:1px solid var(--brd2);display:flex;align-items:center;gap:14px;}
+.c-ico{width:44px;height:44px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.3em;}
+.ci-red{background:var(--acc-bg);border:1px solid var(--acc-brd);}
+.ci-gold{background:var(--gold-bg);border:1px solid var(--gold-brd);}
+.ci-stl{background:var(--stl-bg);border:1px solid var(--stl-brd);}
+.ci-teal{background:var(--teal-bg);border:1px solid var(--teal-brd);}
+.ci-org{background:var(--orange-bg);border:1px solid var(--orange-brd);}
+.c-sub{font-size:.67em;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--ink3);margin-bottom:2px;}
+.c-title{font-family:var(--font-d);font-size:1em;font-weight:600;color:var(--ink);}
+.card-body{padding:26px 28px;}
+
+.ib{border-radius:var(--r);padding:13px 17px;display:flex;gap:11px;align-items:flex-start;margin-bottom:18px;font-size:.87em;line-height:1.65;}
+.ib.red{background:var(--acc-bg);border:1px solid var(--acc-brd);color:var(--acc2);}
+.ib.gold{background:var(--gold-bg);border:1px solid var(--gold-brd);color:var(--gold2);}
+.ib.steel{background:var(--stl-bg);border:1px solid var(--stl-brd);color:var(--steel);}
+.ib.teal{background:var(--teal-bg);border:1px solid var(--teal-brd);color:var(--teal);}
+.ib.orange{background:var(--orange-bg);border:1px solid var(--orange-brd);color:var(--orange-d);}
+.ib .ii{font-size:1.15em;flex-shrink:0;margin-top:1px;}
+.ib p strong{color:inherit;}
+
+.sub-h{font-family:var(--font-b);font-size:.72em;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);margin:22px 0 13px;display:flex;align-items:center;gap:8px;}
+.sub-h::after{content:'';flex:1;height:1px;background:var(--brd2);}
+.sep{border:none;border-top:1px solid var(--brd2);margin:22px 0;}
+
+.prose{font-size:.93em;color:var(--ink2);line-height:1.8;}
+.prose p{margin-bottom:14px;}
+.prose strong{color:var(--ink);font-weight:600;}
+
+.def-box{background:linear-gradient(135deg,#002855 0%,#0057A8 100%);border-radius:var(--r2);padding:24px 28px;margin-bottom:24px;color:#fff;}
+.def-box .def-label{font-size:.65em;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#FFE9B0;margin-bottom:8px;}
+.def-box .def-text{font-family:var(--font-d);font-size:1.05em;font-weight:600;line-height:1.6;font-style:italic;}
+.def-box .def-text em{color:#FFE9B0;font-style:normal;}
+
+.char-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px;}
+@media(max-width:600px){.char-grid{grid-template-columns:1fr;}}
+.char-card{border-radius:var(--r2);padding:20px;border:1px solid;}
+.char-card.cc-stl{background:var(--stl-bg);border-color:var(--stl-brd);}
+.char-card.cc-teal{background:var(--teal-bg);border-color:var(--teal-brd);}
+.char-card.cc-gold{background:var(--gold-bg);border-color:var(--gold-brd);}
+.char-card.cc-red{background:var(--acc-bg);border-color:var(--acc-brd);}
+.char-card.cc-org{background:var(--orange-bg);border-color:var(--orange-brd);}
+.char-icon{font-size:1.6em;margin-bottom:8px;}
+.char-title{font-size:.78em;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;}
+.cc-stl .char-title{color:var(--steel);}
+.cc-teal .char-title{color:var(--teal);}
+.cc-gold .char-title{color:var(--gold2);}
+.cc-red .char-title{color:var(--acc2);}
+.cc-org .char-title{color:var(--orange-d);}
+.char-body{font-size:.85em;color:var(--ink2);line-height:1.6;}
+
+.manif-list{display:flex;flex-direction:column;gap:12px;margin-bottom:8px;}
+.manif-item{display:flex;gap:14px;padding:16px 18px;background:var(--card2);border:1px solid var(--border);border-radius:var(--r2);align-items:flex-start;transition:border-color .2s;}
+.manif-item:hover{border-color:var(--stl-brd);}
+.manif-n{width:32px;height:32px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:.9em;font-weight:700;background:var(--gold-bg);color:var(--gold2);border:1px solid var(--gold-brd);}
+.manif-content{flex:1;}
+.manif-tag{font-size:.63em;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--steel);margin-bottom:3px;}
+.manif-desc{font-size:.88em;color:var(--ink);line-height:1.55;}
+.manif-extra{margin-top:6px;font-size:.82em;color:var(--ink3);font-style:italic;line-height:1.5;}
+
+.tabla-wrap{overflow-x:auto;margin-bottom:8px;}
+table{width:100%;border-collapse:collapse;font-size:.85em;}
+thead tr{background:linear-gradient(90deg,#002855,#0057A8);}
+thead th{padding:11px 14px;text-align:left;color:#fff;font-weight:600;font-size:.78em;text-transform:uppercase;letter-spacing:.05em;}
+tbody tr{border-bottom:1px solid var(--brd2);}
+tbody tr:last-child{border-bottom:none;}
+tbody tr:hover{background:var(--stl-bg);}
+tbody td{padding:11px 14px;color:var(--ink2);vertical-align:top;line-height:1.5;}
+tbody td:first-child{font-weight:600;color:var(--ink);}
+.badge-tbl{display:inline-block;padding:2px 8px;border-radius:12px;font-size:.75em;font-weight:600;}
+.bt-stl{background:var(--stl-bg);color:var(--steel);border:1px solid var(--stl-brd);}
+.bt-gold{background:var(--gold-bg);color:var(--gold2);border:1px solid var(--gold-brd);}
+.bt-teal{background:var(--teal-bg);color:var(--teal);border:1px solid var(--teal-brd);}
+.bt-red{background:var(--acc-bg);color:var(--acc2);border:1px solid var(--acc-brd);}
+.bt-org{background:var(--orange-bg);color:var(--orange-d);border:1px solid var(--orange-brd);}
+
+/* DIMENSIONES TRIPLE */
+.dim3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:18px;}
+@media(max-width:700px){.dim3{grid-template-columns:1fr;}}
+.dim-card{border-radius:var(--r2);padding:18px;border:1px solid var(--border);background:var(--card2);text-align:center;}
+.dim-ico{font-size:1.8em;margin-bottom:6px;}
+.dim-title{font-size:.75em;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--ink3);margin-bottom:5px;}
+.dim-val{font-family:var(--font-d);font-size:1.6em;font-weight:800;line-height:1;}
+.dim-val.dv-stl{color:var(--steel);}
+.dim-val.dv-red{color:var(--acc2);}
+.dim-val.dv-teal{color:var(--teal);}
+.dim-sub{font-size:.76em;color:var(--ink3);margin-top:4px;line-height:1.4;}
+
+/* ESCALA DE BAJA REGULACIÓN */
+.escala-row{display:flex;gap:0;margin-bottom:18px;border-radius:var(--r2);overflow:hidden;border:1px solid var(--border);}
+.esc-item{flex:1;padding:14px 10px;text-align:center;font-size:.78em;}
+.esc-item.e1{background:var(--teal-bg);}
+.esc-item.e2{background:var(--gold-bg);}
+.esc-item.e3{background:var(--orange-bg);}
+.esc-item.e4{background:var(--acc-bg);}
+.esc-title{font-weight:700;display:block;margin-bottom:3px;}
+.e1 .esc-title{color:var(--teal);}
+.e2 .esc-title{color:var(--gold2);}
+.e3 .esc-title{color:var(--orange-d);}
+.e4 .esc-title{color:var(--acc2);}
+.esc-desc{color:var(--ink3);font-size:.88em;}
+
+.semaforo{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:8px;}
+.sem-item{flex:1;min-width:140px;border-radius:var(--r2);padding:16px;text-align:center;border:2px solid;}
+.sem-item.s-verde{background:var(--teal-bg);border-color:var(--teal-brd);}
+.sem-item.s-amarillo{background:var(--gold-bg);border-color:var(--gold-brd);}
+.sem-item.s-naranja{background:var(--orange-bg);border-color:var(--orange-brd);}
+.sem-item.s-rojo{background:var(--acc-bg);border-color:var(--acc-brd);}
+.sem-dot{font-size:1.6em;margin-bottom:4px;}
+.sem-title{font-size:.72em;font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px;}
+.s-verde .sem-title{color:var(--teal);}
+.s-amarillo .sem-title{color:var(--gold2);}
+.s-naranja .sem-title{color:var(--orange-d);}
+.s-rojo .sem-title{color:var(--acc2);}
+.sem-desc{font-size:.78em;color:var(--ink3);line-height:1.4;}
+
+.estrategia-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+@media(max-width:600px){.estrategia-grid{grid-template-columns:1fr;}}
+.estr-card{border-radius:var(--r2);padding:18px;border:1px solid var(--border);background:var(--card2);}
+.estr-num{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-family:var(--font-d);font-size:.85em;font-weight:700;margin-bottom:8px;}
+.en-stl{background:var(--stl-bg);color:var(--steel);border:1px solid var(--stl-brd);}
+.en-gold{background:var(--gold-bg);color:var(--gold2);border:1px solid var(--gold-brd);}
+.en-teal{background:var(--teal-bg);color:var(--teal);border:1px solid var(--teal-brd);}
+.en-org{background:var(--orange-bg);color:var(--orange-d);border:1px solid var(--orange-brd);}
+.en-red{background:var(--acc-bg);color:var(--acc2);border:1px solid var(--acc-brd);}
+.estr-title{font-size:.82em;font-weight:700;color:var(--ink);margin-bottom:6px;}
+.estr-body{font-size:.82em;color:var(--ink2);line-height:1.6;}
+
+.vinc-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;}
+.vinc-chip{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:20px;font-size:.76em;font-weight:600;border:1px solid;}
+.vc-stl{background:var(--stl-bg);color:var(--steel);border-color:var(--stl-brd);}
+.vc-red{background:var(--acc-bg);color:var(--acc2);border-color:var(--acc-brd);}
+.vc-gold{background:var(--gold-bg);color:var(--gold2);border-color:var(--gold-brd);}
+.vc-teal{background:var(--teal-bg);color:var(--teal);border-color:var(--teal-brd);}
+.vc-org{background:var(--orange-bg);color:var(--orange-d);border-color:var(--orange-brd);}
+
+.print-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;background:var(--stl-bg);border:1px solid var(--stl-brd);border-radius:var(--r);color:var(--steel);font-family:var(--font-b);font-size:.84em;font-weight:600;cursor:pointer;transition:all .2s;text-decoration:none;}
+.print-btn:hover{background:rgba(0,87,168,.16);}
+
+.footer{border-top:1px solid var(--border);padding:13px 32px;display:flex;justify-content:space-between;align-items:center;font-size:.72em;color:var(--ink3);flex-wrap:wrap;gap:8px;background:var(--surface);}
+.footer b{color:var(--ink);}
+
+@media print{
+  .topbar,.stripe,.print-btn{display:none!important;}
+  .hero{padding:32px 24px 50px;}
+  .wrap{padding:24px;}
+  .card{break-inside:avoid;box-shadow:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-brand">
+    <div style="background:#fff;border-radius:7px;padding:6px 14px;display:flex;align-items:center;box-shadow:0 1px 6px rgba(0,0,0,.12);">
+      <div style="display:flex;flex-direction:column;align-items:center;line-height:1.2;">
+        <span style="font-weight:800;font-size:1.2em;color:#002855;letter-spacing:.05em;">GESEG</span>
+        <span style="font-size:.55em;font-weight:600;color:#0057A8;letter-spacing:.03em;">Gestión de la Seguridad S.A.S.</span>
+      </div>
+    </div>
+    <div style="width:1px;height:28px;background:rgba(0,40,85,.15);flex-shrink:0;"></div>
+    <div class="tb-name">OSCC — Barranquilla 2026
+      <span>Fichas Técnicas Explicativas · Problemas Públicos · Barrio Rebolo</span>
+    </div>
+  </div>
+  <div class="tb-pills">
+    <span class="pill pill-stl">Problema Público N° 2</span>
+    <span class="pill pill-gold">Auto-Regulación · Convivencia</span>
+    <span class="pill pill-teal">Ficha Técnica</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="tipo-badge">📄 Ficha Técnica Explicativa · Documento de Referencia</div>
+    <div class="prob-badge">Problema Público N° 2 · Diagnóstico Territorial · Rebolo 2026</div>
+    <h1>Baja Auto-Regulación<br><em>Ciudadana</em> y Resistencia<br>a la Autoridad</h1>
+    <div class="prob-text">
+      <strong>Problema Público N° 2:</strong> Bajos niveles de auto-regulación por parte de los ciudadanos respecto a sus comportamientos en el espacio público y en el relacionamiento cotidiano con los demás ciudadanos, y <strong>resistencia generalizada a aceptar el ejercicio de la regulación social formal</strong> que ejercen las autoridades legítimamente constituidas.
+    </div>
+    <div class="zones-row">
+      <div class="zone-chip"><div class="dot dot-red"></div> Barrio Rebolo</div>
+      <div class="zone-chip"><div class="dot dot-red"></div> Localidad Suroriente</div>
+      <div class="zone-chip"><div class="dot dot-gold"></div> 5 manifestaciones identificadas</div>
+      <div class="zone-chip"><div class="dot dot-teal"></div> Convivencia ciudadana</div>
+    </div>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-num">5<em> m.</em></div><div class="stat-lbl">Manifestaciones</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><div class="stat-num">2<em> dim.</em></div><div class="stat-lbl">Dimensiones del problema</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><div class="stat-num">2026</div><div class="stat-lbl">Vigencia</div></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><div class="stat-num">🔒</div><div class="stat-lbl">Institucional</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN -->
+<div class="wrap">
+
+  <!-- 1. DEFINICIÓN Y NATURALEZA -->
+  <div class="card">
+    <div class="card-hdr">
+      <div class="c-ico ci-stl">📌</div>
+      <div><div class="c-sub">Sección 1 · Marco Conceptual</div><div class="c-title">Definición del Problema Público</div></div>
+    </div>
+    <div class="card-body">
+
+      <div class="def-box">
+        <div class="def-label">Enunciado oficial del problema</div>
+        <div class="def-text">Bajos niveles de auto-regulación por parte de los ciudadanos respecto a sus comportamientos en el espacio público y en el relacionamiento cotidiano con los demás ciudadanos, y <em>resistencia generalizada a aceptar el ejercicio de la regulación social formal</em> que ejercen las autoridades legítimamente constituidas.</div>
+      </div>
+
+      <div class="sub-h">📐 Las dos dimensiones del problema</div>
+      <div class="char-grid">
+        <div class="char-card cc-stl">
+          <div class="char-icon">🧍</div>
+          <div class="char-title">Dimensión 1 · Auto-regulación</div>
+          <div class="char-body">Hace referencia a la <strong>capacidad interna</strong> del ciudadano para moderar sus propios comportamientos en función del bienestar colectivo. Cuando esta capacidad es baja, la persona no ajusta su conducta aunque sepa que afecta a otros — consume sustancias en espacios compartidos, invade espacio público, genera ruido o agrede a quienes le señalan la irregularidad.</div>
+        </div>
+        <div class="char-card cc-red">
+          <div class="char-icon">🏛️</div>
+          <div class="char-title">Dimensión 2 · Resistencia a la autoridad</div>
+          <div class="char-body">Hace referencia a la <strong>actitud activa de rechazo</strong> frente a la regulación que ejercen las instituciones del Estado. No se trata solo de incumplimiento pasivo, sino de oposición explícita: bloqueo de operativos, agresiones a funcionarios, difusión de narrativas que deslegitiman a las autoridades y percepción de que el costo del cumplimiento supera sus beneficios.</div>
+        </div>
+      </div>
+
+      <div class="ib gold">
+        <span class="ii">💡</span>
+        <p><strong>Por qué es un problema público:</strong> Cuando la auto-regulación ciudadana falla de manera <strong>generalizada</strong> en un territorio, el costo de mantener el orden recae exclusivamente sobre las instituciones, lo que las satura y las hace ineficaces. La convivencia sostenible requiere que los propios ciudadanos compartan la responsabilidad de regular los comportamientos colectivos en el espacio común.</p>
+      </div>
+
+      <div class="sub-h">📊 Escala de auto-regulación ciudadana</div>
+      <div class="escala-row">
+        <div class="esc-item e1">
+          <span class="esc-title">🟢 Alta</span>
+          <span class="esc-desc">El ciudadano modera su conducta voluntariamente y acepta la corrección institucional.</span>
+        </div>
+        <div class="esc-item e2">
+          <span class="esc-title">🟡 Media</span>
+          <span class="esc-desc">Incumplimiento selectivo. Respeta normas cuando hay vigilancia o presión social directa.</span>
+        </div>
+        <div class="esc-item e3">
+          <span class="esc-title">🟠 Baja</span>
+          <span class="esc-desc">Incumplimiento frecuente y normalizado. Resistencia verbal ante la corrección institucional.</span>
+        </div>
+        <div class="esc-item e4">
+          <span class="esc-title">🔴 Crítica</span>
+          <span class="esc-desc">Rechazo activo. Agresión a funcionarios, bloqueo de operativos, difusión de discursos anti-institucionales.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 2. MANIFESTACIONES -->
+  <div class="card">
+    <div class="card-hdr">
+      <div class="c-ico ci-gold">📋</div>
+      <div><div class="c-sub">Sección 2 · Evidencias en Campo</div><div class="c-title">Las 5 Manifestaciones del Problema</div></div>
+    </div>
+    <div class="card-body">
+
+      <div class="ib steel">
+        <span class="ii">ℹ️</span>
+        <p>Las manifestaciones son las <strong>formas concretas y observables</strong> en que este problema se expresa en el barrio Rebolo. Su verificación en campo, a través de la ficha de levantamiento PP2, permite establecer el nivel de intensidad del problema en cada sector específico del barrio.</p>
+      </div>
+
+      <div class="manif-list">
+        <div class="manif-item">
+          <div class="manif-n">1</div>
+          <div class="manif-content">
+            <div class="manif-tag">Manifestación 1 · Agresiones a funcionarios públicos</div>
+            <div class="manif-desc">Episodios constantes de agresiones a los funcionarios públicos, protagonizados por todo tipo de ciudadanos: policías, inspectores, operadores de servicios públicos domiciliarios y funcionarios de instituciones distritales.</div>
+            <div class="manif-extra">Indicador: Número de reportes de agresiones a funcionarios por cuadra/mes. Correlaciona con baja credibilidad institucional.</div>
+          </div>
+        </div>
+        <div class="manif-item">
+          <div class="manif-n">2</div>
+          <div class="manif-content">
+            <div class="manif-tag">Manifestación 2 · Bloqueos a operativos institucionales</div>
+            <div class="manif-desc">Episodios de bloqueo protagonizados por ciudadanos ante los operativos que realizan las autoridades, especialmente cuando estos involucran a miembros de la comunidad y lugares de esparcimiento ligados al consumo de licor.</div>
+            <div class="manif-extra">Indicador: Incidentes de obstrucción documentados por la Policía Nacional en la zona.</div>
+          </div>
+        </div>
+        <div class="manif-item">
+          <div class="manif-n">3</div>
+          <div class="manif-content">
+            <div class="manif-tag">Manifestación 3 · Renuencia al cumplimiento normativo</div>
+            <div class="manif-desc">Existe renuencia de los ciudadanos al respeto por las normas: andar indocumentados, no usar el cinturón de seguridad, no usar el casco y chaleco en motocicleta, ocupar indebidamente el espacio público, entre otras.</div>
+            <div class="manif-extra">Indicador: Infractores al Código Nacional de Policía documentados en operativos. Relación entre comparendos impuestos y comparendos pagados.</div>
+          </div>
+        </div>
+        <div class="manif-item">
+          <div class="manif-n">4</div>
+          <div class="manif-content">
+            <div class="manif-tag">Manifestación 4 · Creencia en el alto costo del cumplimiento</div>
+            <div class="manif-desc">Se tiene una creencia generalizada según la cual el cumplimiento a las disposiciones legales tiene costos superiores a permanecer en la ilegalidad o contravenir ciertas disposiciones normativas. Esta percepción es el sustrato cultural que justifica el incumplimiento.</div>
+            <div class="manif-extra">Indicador cualitativo: Expresiones recurrentes durante los levantamientos de campo del tipo "eso no sirve de nada", "la ley es para los de ruana", etc.</div>
+          </div>
+        </div>
+        <div class="manif-item">
+          <div class="manif-n">5</div>
+          <div class="manif-content">
+            <div class="manif-tag">Manifestación 5 · Difusión de percepciones negativas sobre las autoridades</div>
+            <div class="manif-desc">Los ciudadanos contribuyen activamente a la difusión de percepciones negativas en relación con la legitimidad y credibilidad de las autoridades, generando un clima cultural que erosiona la base de la gobernabilidad territorial.</div>
+            <div class="manif-extra">Indicador: Monitoreo de narrativas en grupos de WhatsApp comunitarios y redes sociales. Encuestas de percepción de seguridad y confianza institucional.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dim3">
+        <div class="dim-card">
+          <div class="dim-ico">⚠️</div>
+          <div class="dim-title">Manifestaciones activas</div>
+          <div class="dim-val dv-red">5</div>
+          <div class="dim-sub">Verificables en campo mediante la ficha PP2</div>
+        </div>
+        <div class="dim-card">
+          <div class="dim-ico">🏛️</div>
+          <div class="dim-title">Entidades afectadas</div>
+          <div class="dim-val dv-stl">6+</div>
+          <div class="dim-sub">Policía, OSCC, operadores, inspecciones, funcionarios distritales</div>
+        </div>
+        <div class="dim-card">
+          <div class="dim-ico">🧭</div>
+          <div class="dim-title">Tipo de respuesta</div>
+          <div class="dim-val dv-teal">Dual</div>
+          <div class="dim-sub">Regulación + cultura ciudadana</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 3. CAUSAS Y FACTORES -->
+  <div class="card">
+    <div class="card-hdr">
+      <div class="c-ico ci-org">🔍</div>
+      <div><div class="c-sub">Sección 3 · Análisis Causal</div><div class="c-title">Causas y Factores Explicativos en Rebolo</div></div>
+    </div>
+    <div class="card-body">
+
+      <div class="ib orange">
+        <span class="ii">🔗</span>
+        <p>La baja auto-regulación ciudadana no es un problema de "mala voluntad" individual. Tiene raíces estructurales y contextuales que deben entenderse para diseñar intervenciones efectivas. Los factores que se listan a continuación son los <strong>principales condicionantes</strong> identificados en el barrio Rebolo.</p>
+      </div>
+
+      <div class="sub-h">🏗️ Factores estructurales</div>
+      <div class="char-grid">
+        <div class="char-card cc-red">
+          <div class="char-icon">⚖️</div>
+          <div class="char-title">Percepción de impunidad</div>
+          <div class="char-body">Cuando el incumplimiento no tiene consecuencias visibles y oportunas, se refuerza la creencia de que cumplir es costoso e innecesario. La percepción de que "nadie hace nada" es el principal habilitador de este problema.</div>
+        </div>
+        <div class="char-card cc-org">
+          <div class="char-icon">🔌</div>
+          <div class="char-title">Débil presencia institucional sostenida</div>
+          <div class="char-body">La presencia institucional esporádica e inconsistente genera ciclos de cumplimiento forzado seguidos de incumplimiento inmediato. La regularidad y previsibilidad de la acción institucional es clave para generar hábitos de cumplimiento.</div>
+        </div>
+        <div class="char-card cc-gold">
+          <div class="char-icon">📚</div>
+          <div class="char-title">Déficit de cultura ciudadana acumulado</div>
+          <div class="char-body">La ausencia histórica de educación cívica efectiva y procesos de socialización que refuercen el valor del bien común genera generaciones con baja disposición a respetar normas de convivencia.</div>
+        </div>
+        <div class="char-card cc-stl">
+          <div class="char-icon">💬</div>
+          <div class="char-title">Narrativas anti-institucionales arraigadas</div>
+          <div class="char-body">La desconfianza histórica hacia las autoridades —alimentada por casos de corrupción, abuso y respuestas ineficaces— genera un sustrato cultural que justifica la resistencia como actitud "racional" del ciudadano.</div>
+        </div>
+      </div>
+
+      <div class="sub-h">🚦 Niveles de intensidad del problema en el sector</div>
+      <div class="semaforo">
+        <div class="sem-item s-verde">
+          <div class="sem-dot">🟢</div>
+          <div class="sem-title">Nivel 1</div>
+          <div class="sem-desc">Incumplimiento normativo aislado. Sin resistencia activa a la autoridad.</div>
+        </div>
+        <div class="sem-item s-amarillo">
+          <div class="sem-dot">🟡</div>
+          <div class="sem-title">Nivel 2</div>
+          <div class="sem-desc">Incumplimiento frecuente. Resistencia verbal ante operativos. Percepción negativa de autoridades.</div>
+        </div>
+        <div class="sem-item s-naranja">
+          <div class="sem-dot">🟠</div>
+          <div class="sem-title">Nivel 3</div>
+          <div class="sem-desc">Bloqueos activos a operativos. Agresiones verbales o físicas a funcionarios.</div>
+        </div>
+        <div class="sem-item s-rojo">
+          <div class="sem-dot">🔴</div>
+          <div class="sem-title">Nivel 4</div>
+          <div class="sem-desc">Organización comunitaria para resistir la acción institucional. Normalización del rechazo a la autoridad en toda la comunidad.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 4. RESPUESTA INSTITUCIONAL -->
+  <div class="card">
+    <div class="card-hdr">
+      <div class="c-ico ci-teal">⚙️</div>
+      <div><div class="c-sub">Sección 4 · Marco de Respuesta</div><div class="c-title">Estrategias de Intervención Recomendadas</div></div>
+    </div>
+    <div class="card-body">
+
+      <div class="ib teal">
+        <span class="ii">🎯</span>
+        <p>La respuesta a este problema exige actuar <strong>simultáneamente sobre la norma y sobre la cultura</strong>. Las sanciones sin pedagogía generan más resistencia; la pedagogía sin sanciones no tiene efecto sobre quienes no tienen disposición al cambio. La clave es la <strong>coherencia y consistencia institucional sostenida en el tiempo</strong>.</p>
+      </div>
+
+      <div class="estrategia-grid">
+        <div class="estr-card">
+          <div class="estr-num en-stl">1</div>
+          <div class="estr-title">Aplicación consistente del Código Nacional de Policía</div>
+          <div class="estr-body">Operativos sistemáticos, predecibles y con seguimiento. La regularidad modifica la percepción de impunidad mejor que los operativos masivos esporádicos. Énfasis en el debido proceso y trato digno al ciudadano.</div>
+        </div>
+        <div class="estr-card">
+          <div class="estr-num en-teal">2</div>
+          <div class="estr-title">Programa de cultura ciudadana focalizado en Rebolo</div>
+          <div class="estr-body">Intervenciones pedagógicas en espacio público, colegios y escenarios comunitarios que refuercen el valor del bien común y el respeto por las normas de convivencia, con metodologías participativas y no asistencialistas.</div>
+        </div>
+        <div class="estr-card">
+          <div class="estr-num en-gold">3</div>
+          <div class="estr-title">Construcción de confianza con líderes comunitarios legítimos</div>
+          <div class="estr-body">Identificar y fortalecer a los líderes comunitarios que tienen autoridad moral reconocida en el barrio para que actúen como mediadores y amplificadores de mensajes pro-convivencia. No se trata de cooptar liderazgos, sino de fortalecer los que ya generan cohesión positiva.</div>
+        </div>
+        <div class="estr-card">
+          <div class="estr-num en-org">4</div>
+          <div class="estr-title">Rendición de cuentas institucional en el territorio</div>
+          <div class="estr-body">Espacios regulares donde las instituciones le muestran a la comunidad qué han hecho con las denuncias y reportes recibidos. La transparencia sobre los resultados de la acción institucional reconstruye gradualmente la confianza y reduce la narrativa de impunidad.</div>
+        </div>
+        <div class="estr-card">
+          <div class="estr-num en-red">5</div>
+          <div class="estr-title">Protocolo de manejo de obstrucción a operativos</div>
+          <div class="estr-body">Definición de un procedimiento claro y entrenado para que los funcionarios respondan ante los bloqueos de operativos sin escalar el conflicto, documentando cada episodio para el seguimiento institucional y la posible judicialización.</div>
+        </div>
+        <div class="estr-card">
+          <div class="estr-num en-stl">6</div>
+          <div class="estr-title">Monitoreo de percepción ciudadana</div>
+          <div class="estr-body">Encuestas periódicas de percepción de legitimidad institucional en el barrio. Los cambios en estos indicadores son los mejores termómetros de la efectividad de las intervenciones sobre este problema público.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 5. TABLA RESUMEN -->
+  <div class="card">
+    <div class="card-hdr">
+      <div class="c-ico ci-gold">📊</div>
+      <div><div class="c-sub">Sección 5 · Síntesis Operativa</div><div class="c-title">Tabla Resumen del Problema Público N° 2</div></div>
+    </div>
+    <div class="card-body">
+      <div class="tabla-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Dimensión</th>
+              <th>Descripción</th>
+              <th>Tipología</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Naturaleza del problema</td>
+              <td>Déficit de regulación interna (auto-regulación) y externa (aceptación de la autoridad) en el comportamiento ciudadano</td>
+              <td><span class="badge-tbl bt-stl">Cultura ciudadana</span></td>
+            </tr>
+            <tr>
+              <td>Dimensiones del problema</td>
+              <td>1. Comportamientos en espacio público · 2. Resistencia a la institucionalidad</td>
+              <td><span class="badge-tbl bt-gold">Doble dimensión</span></td>
+            </tr>
+            <tr>
+              <td>N° de manifestaciones</td>
+              <td>5 manifestaciones identificadas en el diagnóstico territorial</td>
+              <td><span class="badge-tbl bt-stl">5 indicadores</span></td>
+            </tr>
+            <tr>
+              <td>Sujetos afectados</td>
+              <td>Funcionarios públicos, ciudadanía en general, tejido institucional del barrio</td>
+              <td><span class="badge-tbl bt-red">Alta afectación</span></td>
+            </tr>
+            <tr>
+              <td>Ruta de intervención primaria</td>
+              <td>Cultura ciudadana + aplicación del Código de Policía + reconstrucción de confianza</td>
+              <td><span class="badge-tbl bt-teal">Triple vía</span></td>
+            </tr>
+            <tr>
+              <td>Escalada potencial</td>
+              <td>Si no se interviene: normalización de la agresión a funcionarios, parálisis institucional territorial</td>
+              <td><span class="badge-tbl bt-red">Riesgo alto</span></td>
+            </tr>
+            <tr>
+              <td>Articulación interinstitucional</td>
+              <td>Policía Nacional, OSCC, Inspecciones de Policía, Secretaría de Cultura, Secretaría de Educación</td>
+              <td><span class="badge-tbl bt-org">Multi-entidad</span></td>
+            </tr>
+            <tr>
+              <td>Instrumento de levantamiento</td>
+              <td>Ficha de Levantamiento PP2 — 5 secciones — verificación de las 5 manifestaciones con semáforo de intensidad</td>
+              <td><span class="badge-tbl bt-stl">Ficha PP2</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sub-h">🔗 Vinculación con otros problemas públicos del diagnóstico</div>
+      <div class="prose" style="margin-bottom:12px;">
+        <p>La baja auto-regulación ciudadana es un problema transversal que <strong>potencia la intensidad</strong> de casi todos los demás problemas del diagnóstico. Sin cultura ciudadana, las intervenciones sobre los otros problemas requieren mayor esfuerzo institucional y tienen menor sostenibilidad:</p>
+      </div>
+      <div class="vinc-row">
+        <span class="vinc-chip vc-stl">🔗 PP1 · Grupos en espacio público</span>
+        <span class="vinc-chip vc-red">🔗 PP3 · Justicia por mano propia</span>
+        <span class="vinc-chip vc-gold">🔗 PP4 · Liderazgos comunitarios perversos</span>
+        <span class="vinc-chip vc-teal">🔗 PP9 · Vigilancia privada ilegal</span>
+        <span class="vinc-chip vc-org">🔗 PP10 · Violencia en entornos escolares</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTÓN IMPRIMIR -->
+  <div style="display:flex;justify-content:flex-end;margin-top:8px;margin-bottom:40px;">
+    <a class="print-btn" onclick="window.print()">🖨️ Imprimir / Exportar PDF</a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div>
+    <b>GESEG</b> · Ficha Técnica Explicativa PP2 · OSCC Barranquilla 2026<br>
+    <span style="font-size:.85em;color:var(--ink3);line-height:1.6;">
+      Autoría: Omar Rubiano Castro · CONVIVE 360 · Alcaldía Local de Barranquilla<br>
+      Fuente: SIEDCO-Policía Nacional · Diagnóstico participativo OSCC (mayo 2017)
+    </span>
+  </div>
+  <div>Confidencial · Uso institucional exclusivo</div>
+</div>
+
+</body>
+</html>
